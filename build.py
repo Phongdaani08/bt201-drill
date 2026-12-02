@@ -12,7 +12,7 @@ HEAD = """<!doctype html>
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F8F8F8" media="(prefers-color-scheme: light)">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="BT201">
+<meta name="apple-mobile-web-app-title" content="Phum Rak Itim">
 <link rel="apple-touch-icon" href="icon.png">
 <style>
 :root { padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px); }

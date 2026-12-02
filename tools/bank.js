@@ -2,7 +2,7 @@
 const fs = require("fs");
 const path = require("path");
 const FILE = path.join(__dirname, "..", "index.html");
-const ENTRY = /^\s*\{ d:\d, c:"/;
+const ENTRY = /^\s*\{ (?:h:1, )?d:\d, c:"/;
 
 function load() {
   const html = fs.readFileSync(FILE, "utf8");
